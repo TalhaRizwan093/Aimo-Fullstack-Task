@@ -1,0 +1,26 @@
+import { Country } from '../types';
+
+export const COUNTRIES: readonly Country[] = [
+  { code: 'AU', label: 'Australia' },
+  { code: 'BR', label: 'Brazil' },
+  { code: 'CA', label: 'Canada' },
+  { code: 'CH', label: 'Switzerland' },
+  { code: 'DE', label: 'Germany' },
+  { code: 'DK', label: 'Denmark' },
+  { code: 'ES', label: 'Spain' },
+  { code: 'FI', label: 'Finland' },
+  { code: 'FR', label: 'France' },
+  { code: 'GB', label: 'United Kingdom' },
+  { code: 'IE', label: 'Ireland' },
+  { code: 'IN', label: 'India' },
+  { code: 'IR', label: 'Iran' },
+  { code: 'MX', label: 'Mexico' },
+  { code: 'NL', label: 'Netherlands' },
+  { code: 'NO', label: 'Norway' },
+  { code: 'NZ', label: 'New Zealand' },
+  { code: 'RS', label: 'Serbia' },
+  { code: 'SE', label: 'Sweden' },
+  { code: 'TR', label: 'Turkey' },
+  { code: 'UA', label: 'Ukraine' },
+  { code: 'US', label: 'United States' },
+] as const;
